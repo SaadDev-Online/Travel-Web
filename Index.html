@@ -3,35 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel Project</title>
-    <link
-    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
-    rel="stylesheet"/>
+    <title>HyranTravel — Plan Your Next Adventure</title>
+    <meta name="description" content="HyranTravel helps you find great flights, comfy hotels, and fun local tours. Plan your dream trip with real people who love travel.">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
     <link rel="stylesheet" href="Style.css">
 </head>
 <body>
+
+    <!-- ===== NAV ===== -->
     <nav>
         <div class="nav__header">
             <div class="nav__logo">
-                <a href="#">Soul<span>Travel.</span></a>
+                <a href="#top">Hyran<span>Travel.</span></a>
             </div>
             <div class="nav__menu__btn" id="menu-btn">
                 <span><i class="ri-menu-line"></i></span>
             </div>
         </div>
         <ul class="nav__links" id="nav-links">
-            <li><a href="#">Destination</a></li>
-            <li><a href="#">Package</a></li>
-            <li><a href="#">Blog</a></li>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
         </ul>
         <div class="nav__btns">
             <button class="btn sign__up">Sign Up</button>
             <button class="btn sign__in">Sign In</button>
         </div>
     </nav>
-    <header class="header__container">
+
+    <!-- ===== HERO ===== -->
+    <header class="header__container" id="top">
         <div class="header__image">
             <div class="header__image__card header__image__card-1">
                 <span><i class="ri-key-line"></i></span>
@@ -49,12 +52,13 @@
                 <span><i class="ri-guide-line"></i></span>
                 Tour Guide
             </div>
-            <img src="Images/hero.png" alt="hero img">
+            <img src="https://images.pexels.com/photos/4117791/pexels-photo-4117791.jpeg?auto=compress&cs=tinysrgb&w=1200" fetchpriority="high" alt="Traveler with a backpack sitting on a cliff edge, looking out over a misty mountain valley">
         </div>
         <div class="header__content">
-            <h1>LET'S GO!<br />THE <Span>ADVENTURE</Span> IS WAITING FOR YOU</h1>
-            <p>Discover the world's most breathtaking destinations with our expertly crafted travel guides. From hidden gems to iconic landmarks, we help you plan unforgettable adventures tailored to your dreams. Start your journey today and turn wanderlust into unforgettable memories!</p>
-            <form action="/">
+            <p class="eyebrow">Trusted by travelers worldwide</p>
+            <h1>LET'S GO!<br />THE <span>ADVENTURE</span> IS WAITING FOR YOU</h1>
+            <p>Do you dream about far away places? We can help you get there. Our team finds great flights, comfy hotels, and fun local guides for every kind of trip. It does not matter if you like quiet beaches or busy cities full of lights. We plan trips that feel easy and fun, right from your first message to us. Search below and see where your next story begins.</p>
+            <form action="/" id="search-form">
                 <div class="input__row">
                     <div class="input__group">
                         <h5>Destination</h5>
@@ -64,20 +68,312 @@
                         </div>
                     </div>
                     <div class="input__group">
-                        <h5>Destination</h5>
+                        <h5>Travel Date</h5>
                         <div>
-                            <span><i class="ri-calender-2-line"></i></span>
-                            <input type="text" placeholder="17 July 2025" />
+                            <span><i class="ri-calendar-2-line"></i></span>
+                            <input type="text" placeholder="17 December 2026" />
                         </div>
                     </div>
                 </div>
                 <button type="submit">Search</button>
             </form>
-            <div class="bar">
-                Copyright @ Web Design Mastery. All rights reserved.
-            </div>
         </div>
     </header>
+
+    <!-- ===== STATS STRIP ===== -->
+    <section class="stats">
+        <div class="stats__inner">
+            <div class="stat">
+                <h3>500+</h3>
+                <p>Happy Travelers</p>
+            </div>
+            <div class="stat">
+                <h3>40+</h3>
+                <p>Destinations</p>
+            </div>
+            <div class="stat">
+                <h3>10</h3>
+                <p>Years of Trips</p>
+            </div>
+            <div class="stat">
+                <h3>24/7</h3>
+                <p>Real Support</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DESTINATIONS ===== -->
+    <section class="destinations" id="destinations">
+        <div class="section__head">
+            <p class="eyebrow">Where to next?</p>
+            <h2>Popular Places To Visit</h2>
+            <p class="section__text">These are the trips our travelers love the most. Pick one below, or tell us your dream place and we will build a trip just for you.</p>
+        </div>
+        <div class="destination__grid">
+            <div class="destination__card" style="--bg-image: url('https://images.pexels.com/photos/17697776/pexels-photo-17697776/free-photo-of-clear-sky-over-eiffel-tower.jpeg?w=1260&h=750&dpr=1')">
+                <i class="ri-eiffel-tower-line"></i>
+                <h3>Paris, France</h3>
+                <p>Walk by the river, see the lights, and enjoy fresh pastries every morning.</p>
+                <span class="tag">From $899</span>
+            </div>
+            <div class="destination__card" style="--bg-image: url('https://images.pexels.com/photos/5777538/pexels-photo-5777538.jpeg?w=1260&h=750&dpr=1')">
+                <i class="ri-plant-line"></i>
+                <h3>Bali, Indonesia</h3>
+                <p>Warm beaches, green rice fields, and calm days that help you slow down.</p>
+                <span class="tag">From $749</span>
+            </div>
+            <div class="destination__card" style="--bg-image: url('https://images.pexels.com/photos/1010657/pexels-photo-1010657.jpeg?auto=compress&w=1260&h=750&dpr=1')">
+                <i class="ri-sun-line"></i>
+                <h3>Santorini, Greece</h3>
+                <p>White houses, blue rooftops, and some of the best sunsets in the world.</p>
+                <span class="tag">From $1,050</span>
+            </div>
+            <div class="destination__card" style="--bg-image: url('https://images.pexels.com/photos/2820104/pexels-photo-2820104.jpeg?auto=compress&w=1260&h=750&dpr=1')">
+                <i class="ri-cherry-line"></i>
+                <h3>Kyoto, Japan</h3>
+                <p>Old temples, quiet gardens, and a city that mixes new and old with style.</p>
+                <span class="tag">From $1,199</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PACKAGES / SERVICES ===== -->
+    <section class="packages" id="packages">
+        <div class="section__head">
+            <p class="eyebrow">Simple, all in one place</p>
+            <h2>What We Offer</h2>
+            <p class="section__text">Trip planning should feel easy, not stressful. Here is how we take care of the details for you.</p>
+        </div>
+        <div class="packages__grid">
+            <div class="package__card">
+                <div class="package__icon"><i class="ri-flight-takeoff-line"></i></div>
+                <h3>Flight Booking</h3>
+                <p>We search many airlines to find you good flight times at fair prices, so you save money without losing comfort.</p>
+                <a href="#contact">Learn More <i class="ri-arrow-right-line"></i></a>
+            </div>
+            <div class="package__card package__card--active">
+                <div class="package__icon"><i class="ri-hotel-line"></i></div>
+                <h3>Hotel Booking</h3>
+                <p>From cosy guesthouses to full resorts, we pick stays that match your budget and the trip you have in mind.</p>
+                <a href="#contact">Learn More <i class="ri-arrow-right-line"></i></a>
+            </div>
+            <div class="package__card">
+                <div class="package__icon"><i class="ri-guide-line"></i></div>
+                <h3>Guided Tours</h3>
+                <p>Our local guides know the small streets and hidden spots that most visitors never get to see.</p>
+                <a href="#contact">Learn More <i class="ri-arrow-right-line"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="about__image">
+            <img loading="lazy" src="https://images.pexels.com/photos/7235911/pexels-photo-7235911.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Close-up of a world map with a compass, used for planning a trip">
+        </div>
+        <div class="about__content">
+            <p class="eyebrow">Why travel with us</p>
+            <h2>We Plan Trips Like We Are Going Too</h2>
+            <p>HyranTravel started with one simple idea. Trip planning should feel exciting, not like extra work. Our small team has visited many of the places we sell, so we only suggest hotels, tours, and flights that we would pick for ourselves. When you write to us, a real person reads your message and helps you build a trip that fits your time, your budget, and your style.</p>
+            <ul class="about__list">
+                <li><i class="ri-checkbox-circle-fill"></i> Easy booking in just a few steps</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Local experts in every destination</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Best price guarantee on every trip</li>
+                <li><i class="ri-checkbox-circle-fill"></i> Real support, day or night</li>
+            </ul>
+            <button class="btn btn--primary">Meet The Team</button>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="steps">
+        <div class="section__head">
+            <p class="eyebrow">It only takes 3 steps</p>
+            <h2>How It Works</h2>
+        </div>
+        <div class="steps__grid">
+            <div class="step">
+                <span class="step__number">01</span>
+                <h3>Tell Us Your Plan</h3>
+                <p>Share where you want to go, when, and what you enjoy most on a trip.</p>
+            </div>
+            <div class="step">
+                <span class="step__number">02</span>
+                <h3>We Build Your Trip</h3>
+                <p>Our team puts together flights, stays, and tours that match your idea.</p>
+            </div>
+            <div class="step">
+                <span class="step__number">03</span>
+                <h3>Pack And Go</h3>
+                <p>Once you say yes, we handle the bookings. All you do is enjoy the trip.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials">
+        <div class="section__head">
+            <p class="eyebrow">Real trips, real people</p>
+            <h2>What Our Travelers Say</h2>
+        </div>
+        <div class="testimonial__grid">
+            <div class="testimonial__card">
+                <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
+                <p>"Our whole trip to Bali was planned in one week. Every hotel and tour felt like it was picked just for us."</p>
+                <div class="testimonial__person">
+                    <img loading="lazy" src="Images/test.png" alt="Portrait of traveler Amara">
+                    <div>
+                        <h4>Amara K.</h4>
+                        <span>Bali Trip</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial__card">
+                <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i></div>
+                <p>"I told them I wanted a quiet trip with good food. That is exactly what I got in Kyoto. I will book again."</p>
+                <div class="testimonial__person">
+                    <img loading="lazy" src="Images/test3.png" alt="Portrait of traveler Daniel">
+                    <div>
+                        <h4>Daniel R.</h4>
+                        <span>Kyoto Trip</span>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial__card">
+                <div class="stars"><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-half-fill"></i></div>
+                <p>"The support team answered fast, even at night. It made the whole trip to Paris feel stress free."</p>
+                <div class="testimonial__person">
+                    <img loading="lazy" src="Images/test2.png" alt="Portrait of traveler Sana">
+                    <div>
+                        <h4>Sana M.</h4>
+                        <span>Paris Trip</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BLOG ===== -->
+    <section class="blog" id="blog">
+        <div class="section__head">
+            <p class="eyebrow">From our notebook</p>
+            <h2>Travel Tips &amp; Stories</h2>
+        </div>
+        <div class="blog__grid">
+            <article class="blog__card">
+                <div class="blog__thumb" style="background-image:url('https://images.pexels.com/photos/163185/old-retro-antique-vintage-163185.jpeg?auto=compress&w=1260&h=750&dpr=1')"></div>
+                <span class="blog__date">May 12, 2026</span>
+                <h3>Simple Trip Planning Tips</h3>
+                <p>Learn how to plan a trip step by step, so you feel calm and ready before you fly.</p>
+                <a href="#">Read More <i class="ri-arrow-right-line"></i></a>
+            </article>
+            <article class="blog__card">
+                <div class="blog__thumb" role="img" aria-label="Sunny beach coastline in Bali" style="background-image:url('https://images.pexels.com/photos/34595060/pexels-photo-34595060.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1')"></div>
+                <span class="blog__date">April 28, 2026</span>
+                <h3>Best Time To Visit Bali</h3>
+                <p>Find out which months give you sunny days, smaller crowds, and better prices.</p>
+                <a href="#">Read More <i class="ri-arrow-right-line"></i></a>
+            </article>
+            <article class="blog__card">
+                <div class="blog__thumb" style="background-image:url('https://images.pexels.com/photos/1815385/pexels-photo-1815385.jpeg?auto=compress&w=1260&h=750&dpr=1')"></div>
+                <span class="blog__date">April 09, 2026</span>
+                <h3>How To Save On Flights</h3>
+                <p>Simple habits that can lower your ticket price without extra stops or stress.</p>
+                <a href="#">Read More <i class="ri-arrow-right-line"></i></a>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER CTA ===== -->
+    <section class="newsletter" style="--bg-image: url('https://images.pexels.com/photos/3379736/pexels-photo-3379736.jpeg?auto=compress&w=1260&h=750&dpr=1')">
+        <div class="newsletter__inner">
+            <h2>Ready For Your Next Trip?</h2>
+            <p>Join our list and get fresh travel deals and simple trip tips in your inbox.</p>
+            <form class="newsletter__form" id="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="section__head">
+            <p class="eyebrow">We would love to hear from you</p>
+            <h2>Get In Touch</h2>
+        </div>
+        <div class="contact__grid">
+            <div class="contact__info">
+                <div class="contact__item">
+                    <i class="ri-phone-line"></i>
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>+1 (555) 234-1200</p>
+                    </div>
+                </div>
+                <div class="contact__item">
+                    <i class="ri-mail-line"></i>
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>hello@hyrantravel.com</p>
+                    </div>
+                </div>
+                <div class="contact__item">
+                    <i class="ri-map-pin-2-line"></i>
+                    <div>
+                        <h4>Visit Us</h4>
+                        <p>221 Journey Street, Suite 4</p>
+                    </div>
+                </div>
+            </div>
+            <form class="contact__form" id="contact-form">
+                <div class="input__row">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                </div>
+                <input type="text" placeholder="Subject">
+                <textarea rows="4" placeholder="Tell us about your dream trip"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer__grid">
+            <div class="footer__brand">
+                <a href="#top" class="nav__logo"><span>Hyran</span>Travel.</a>
+                <p>We help you turn wanderlust into simple, well planned trips.</p>
+                <div class="footer__socials">
+                    <a href="#"><i class="ri-facebook-fill"></i></a>
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-twitter-x-line"></i></a>
+                    <a href="#"><i class="ri-pinterest-line"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4>Company</h4>
+                <a href="#about">About Us</a>
+                <a href="#blog">Blog</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer__col">
+                <h4>Explore</h4>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#">Sign Up</a>
+            </div>
+            <div class="footer__col">
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+            </div>
+        </div>
+        <div class="bar">
+            Copyright &copy; 2026 HyranTravel. All rights reserved. &mdash; Site by Web Design Mastery.
+        </div>
+    </footer>
 
     <script src="https://unpkg.com/scrollreveal"></script>
     <script src="Script.js"></script>
